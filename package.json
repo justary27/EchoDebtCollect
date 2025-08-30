@@ -20,7 +20,7 @@
     "drizzle-orm": "^0.44.2",
     "express": "^5.1.0",
     "livekit-server-sdk": "^2.13.0",
-    "next": "15.3.3",
+    "next": "15.4.7",
     "node-fetch": "^3.3.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
